@@ -11,7 +11,7 @@ Também utilizo desenvolvimento assistido por IA, envolvendo detalhamento de req
 - **[MEDCLINIC API](https://github.com/ptrjr/medclinic-api)** — projeto acadêmico em desenvolvimento, com autenticação JWT, controle de acesso para administradores e atendentes, Express, TypeORM e PostgreSQL.
 - **[BookStore Manager CLI](https://github.com/ptrjr/bookstore-manager-cli)** — aplicação de terminal para gerenciamento de livros, clientes e empréstimos, utilizando Node.js, TypeScript e PostgreSQL.
 - **[Almoxarifado Dashboard](https://github.com/ptrjr/almoxarifado-dashboard)** — projeto de controle de estoque com Java, Spring Boot e React.
-- **LJ Core** — sistema interno em desenvolvimento para gestão operacional e administrativa, incluindo controle de ponto. Repositório privado; demonstração disponível mediante solicitação.
+- **[LJ Core](https://github.com/ptrjr/ljcore-demo)** — sistema de gestão operacional e controle de ponto com Node.js, TypeScript, Express e SQLite. Inclui escalações, conferência de jornadas e relatórios Excel. Desenvolvimento encerrado, com versão demonstrativa pública usando dados fictícios.
 
 ## Tecnologias que utilizo nos projetos
 
